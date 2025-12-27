@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Tarun-React/static/css/main.309528c7.css",
+    "main.js": "/Tarun-React/static/js/main.e16f0cbb.js",
+    "static/js/453.cfdab195.chunk.js": "/Tarun-React/static/js/453.cfdab195.chunk.js",
+    "index.html": "/Tarun-React/index.html",
+    "main.309528c7.css.map": "/Tarun-React/static/css/main.309528c7.css.map",
+    "main.e16f0cbb.js.map": "/Tarun-React/static/js/main.e16f0cbb.js.map",
+    "453.cfdab195.chunk.js.map": "/Tarun-React/static/js/453.cfdab195.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.309528c7.css",
+    "static/js/main.e16f0cbb.js"
+  ]
+}
